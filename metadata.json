@@ -1,0 +1,6 @@
+{
+  "name": "MCQ Paper Generator",
+  "description": "Quickly create and export professional exam-ready MCQ papers with voice input, live preview, and print/PDF support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
